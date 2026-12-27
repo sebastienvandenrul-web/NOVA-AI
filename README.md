@@ -13,7 +13,7 @@ NOVA is intended to combine conversational intelligence with voice, vision, memo
 
 **Development stage: Active / Work in Progress (WIP)**
 
-The repository is being built incrementally. At this stage, it contains the initial project foundation, architecture documentation, development direction, and selected technical decisions. It does **not** contain a finished NOVA application or a complete implementation of the systems described below.
+The repository is being built incrementally. It contains the initial project foundation and a first provider integration, but it does **not** contain a finished NOVA application or a complete implementation of the systems described below.
 
 - No stable public release is available.
 - No production-readiness claim is made.
@@ -66,15 +66,25 @@ The current direction for the first native-local-AI phase is to bundle and manag
 
 This runtime decision is separate from the longer-term NOVA Native model effort. The project does not currently select llama.cpp as its NOVA runtime foundation.
 
+## Implemented code in this repository
+
+The current source includes:
+
+- Provider-neutral AI request and response contracts.
+- An initial OpenAI-compatible Chat Completions provider for local loopback and remote HTTPS endpoints.
+- Unit tests for request validation and provider HTTP behaviour.
+- A minimal WPF development shell and local model-runtime lifecycle contracts.
+
+See the [provider integration guide](docs/providers/openai-compatible.md) for endpoint configuration, limitations, and validation details. These components are an early development foundation, not a complete assistant.
+
 ## Repository layout
 
 ```text
 NOVA-AI/
-├── .github/                 # Issue and pull request templates, workflows
-├── docs/                    # Architecture, roadmap, decisions, security notes
-├── src/                     # Application and library source (as implementation begins)
+├── .github/                 # Issue templates and CI workflows
+├── docs/                    # Architecture, provider guides, roadmap, decisions
+├── src/                     # Application and library source
 ├── tests/                   # Automated tests
-├── tools/                   # Development and maintenance utilities
 ├── README.md
 ├── DEVELOPMENT_STATUS.md
 ├── CONTRIBUTING.md
@@ -82,20 +92,18 @@ NOVA-AI/
 └── .gitignore
 ```
 
-Directories for future source code may be added as implementation work is ready. This repository does not imply that planned components are already implemented.
-
 ## Getting started
 
-This repository currently contains the project foundation and documentation. There is not yet a complete application build or supported installation package.
+This repository contains an early development foundation. There is not yet a complete application build or supported installation package.
 
-1. Read [the architecture overview](docs/ARCHITECTURE.md).
-2. Review [the roadmap](docs/ROADMAP.md).
-3. Read [the architecture decisions](docs/decisions/README.md).
-4. Review [the development status](DEVELOPMENT_STATUS.md).
+1. Read the [architecture overview](docs/ARCHITECTURE.md).
+2. Review the [roadmap](docs/ROADMAP.md).
+3. Read the [architecture decisions](docs/decisions/README.md).
+4. Review the [development status](DEVELOPMENT_STATUS.md).
 5. Follow the [development setup guide](docs/DEVELOPMENT_SETUP.md).
-5. Follow [the contribution guide](CONTRIBUTING.md) before proposing changes.
+6. Read the [contribution guide](CONTRIBUTING.md) before proposing changes.
 
-Build and test instructions will be added alongside the first runnable source projects.
+Build and test the solution using the commands in the development setup guide. The initial CI workflow runs restore, build, and tests on Windows with .NET 10.
 
 ## Security
 
