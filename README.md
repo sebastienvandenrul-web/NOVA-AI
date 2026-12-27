@@ -1,5 +1,7 @@
 # NOVA AI
 
+[![NOVA CI](https://github.com/sebastienvandenrul-web/NOVA-AI/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/sebastienvandenrul-web/NOVA-AI/actions/workflows/ci.yml)
+
 > [!WARNING]
 > **NOVA AI IS NOT FINISHED. THIS PROJECT IS CURRENTLY IN THE DEVELOPMENT STAGE.**
 >

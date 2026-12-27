@@ -27,7 +27,7 @@ The presence of a design, architecture document, roadmap item, interface, or pro
 - Initial local model-runtime lifecycle contracts.
 - A GitHub Actions workflow that restores, builds, and tests the solution on Windows with .NET 10.
 
-The previous provider-and-conversation implementation passed GitHub Actions run 9. The current desktop chat integration has been committed but still requires its own CI result before it can be marked as validated.
+The previous provider-and-conversation implementation passed GitHub Actions run 9. The desktop chat integration passed GitHub Actions run 11, including restore, build, and the complete automated test suite: [run 11](https://github.com/sebastienvandenrul-web/NOVA-AI/actions/runs/52179388965).
 
 These components are an early development foundation. They do not constitute a complete NOVA application.
 
