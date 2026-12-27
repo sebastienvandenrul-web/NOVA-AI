@@ -7,39 +7,41 @@
 
 ## Overall status
 
-- **Project state:** Development stage
+- **Project state:** Active development
 - **Release status:** No stable public release
 - **Production readiness:** Not established
-- **Repository maturity:** Initial foundation and documentation
-- **Implementation status:** Incremental; individual components must be assessed separately
+- **Repository maturity:** Initial codebase foundation and project documentation
+- **Implementation status:** Early scaffolding; core functionality remains to be developed and validated
 
-The presence of a design, architecture document, roadmap item, folder, interface, or decision record does not prove that the corresponding feature has been implemented.
+The presence of a design, architecture document, roadmap item, interface, or project file does not prove that the corresponding feature has been implemented.
 
 ## What currently exists in this repository
 
-The initial repository foundation includes:
+- Project overview, architecture documentation, roadmap, and architecture decision records.
+- Agent/contributor instructions in `AGENTS.md`.
+- A .NET 10 solution containing a core library, a WPF desktop host, and a core test project.
+- Initial provider-neutral AI request/response contracts.
+- Initial local model runtime lifecycle contracts.
+- A minimal WPF development shell that displays an explicit work-in-progress notice.
+- A small initial unit-test suite for AI request validation.
+- A GitHub Actions workflow intended to restore, build, and test the solution on Windows.
+- Contribution and security guidance, issue templates, and a baseline Git ignore configuration.
 
-- Project overview and development direction.
-- High-level architecture documentation.
-- A roadmap of intended workstreams.
-- Initial architecture decision records.
-- Contribution and security guidance.
-- GitHub issue templates.
-- A baseline Git ignore configuration.
-
-These items are documentation and repository scaffolding. They are not a finished application.
+These are starter scaffolding and contracts. They do not constitute a complete NOVA application.
 
 ## What is not being claimed
 
 This repository does not currently claim that:
 
-- A complete NOVA desktop application is available.
-- All planned modules are implemented or integrated.
+- A complete NOVA desktop assistant is available.
+- The WPF shell provides chat or model inference.
+- Any AI provider implementation is integrated in this new codebase.
+- The bundled Ollama runtime manager is implemented.
 - NOVA Native is trained or ready for use.
-- Runtime management is fully implemented and security-validated.
-- Voice, avatar, vision, memory, agents, or plugins are production-ready.
+- Voice, avatar, vision, memory, agents, or plugins are implemented.
+- Named Pipe transport is secure or validated.
 - Installers, updates, or release packages are complete.
-- The system has passed full end-to-end, performance, or security validation.
+- The solution or tests have passed a local build or CI run unless a successful run is linked and recorded.
 
 ## Status definitions
 
