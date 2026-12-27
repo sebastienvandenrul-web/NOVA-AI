@@ -1,0 +1,59 @@
+# IDEs and editors
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+out/
+build/
+dist/
+
+# .NET
+*.pdb
+*.cache
+*.log
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Node
+node_modules/
+
+# Model weights and large local datasets
+*.safetensors
+*.gguf
+*.onnx
+*.pt
+*.pth
+*.bin
+models/
+datasets/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
