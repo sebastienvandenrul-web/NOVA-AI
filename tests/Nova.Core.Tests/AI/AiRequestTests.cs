@@ -1,3 +1,4 @@
+using Xunit;
 using Nova.Core.AI;
 
 namespace Nova.Core.Tests.AI;
