@@ -13,7 +13,7 @@ NOVA is intended to combine conversational intelligence with voice, vision, memo
 
 **Development stage: Active / Work in Progress (WIP)**
 
-The repository is being built incrementally. It contains the initial project foundation and a first provider integration, but it does **not** contain a finished NOVA application or a complete implementation of the systems described below.
+The repository is being built incrementally. It contains an initial Windows desktop chat experience and a provider integration, but it does **not** contain a finished NOVA application or a complete implementation of the systems described below.
 
 - No stable public release is available.
 - No production-readiness claim is made.
@@ -73,10 +73,11 @@ The current source includes:
 - Provider-neutral AI request, response, and conversation-message contracts.
 - An OpenAI-compatible Chat Completions provider for local loopback and remote HTTPS endpoints.
 - Caller-supplied multi-message conversation history, with supported system, user, and assistant roles.
-- Unit tests for request validation, history serialization, authentication-header handling, HTTP errors, malformed responses, and endpoint transport validation.
-- A minimal WPF development shell and local model-runtime lifecycle contracts.
+- An in-memory chat session that preserves context across turns and rolls back failed requests.
+- An initial Windows WPF chat interface configured through process environment variables.
+- Unit tests for request validation, history serialization, session behaviour, authentication-header handling, HTTP errors, malformed responses, and endpoint transport validation.
 
-See the [provider integration guide](docs/providers/openai-compatible.md) for endpoint configuration, limitations, and validation details. These components are an early development foundation, not a complete assistant.
+See the [provider integration guide](docs/providers/openai-compatible.md) and [development setup guide](docs/DEVELOPMENT_SETUP.md) for configuration and known limitations. These components are an early development foundation, not a complete assistant.
 
 ## Repository layout
 

@@ -21,6 +21,7 @@ This roadmap records the intended workstreams. It is not a release promise; phas
 - [x] Define initial provider-neutral AI request and response contracts.
 - [x] Define the initial local model-runtime lifecycle contract.
 - [x] Define validated conversation-message and request-history contracts.
+- [x] Implement an in-memory chat session with ordered requests and failure rollback.
 - [ ] Define service boundaries and configuration ownership in code.
 - [ ] Establish structured diagnostics and error handling.
 - [ ] Add automated tests for startup, shutdown, and service registration.
@@ -70,6 +71,10 @@ This roadmap records the intended workstreams. It is not a release promise; phas
 
 ## Workstream 7 — Windows Desktop & distribution
 
+- [x] Add an initial WPF chat surface backed by the core chat session.
+- [x] Configure the first provider through environment variables rather than committed credentials.
+- [ ] Add configuration UI and secure OS-backed secret storage.
+- [ ] Add conversation persistence with explicit retention and deletion controls.
 - [ ] Stabilize the desktop shell and service integration.
 - [ ] Define installer, update, and rollback behaviour.
 - [ ] Validate packaging and clean-machine installation.
