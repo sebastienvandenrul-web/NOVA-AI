@@ -92,6 +92,7 @@ This repository currently contains the project foundation and documentation. The
 2. Review [the roadmap](docs/ROADMAP.md).
 3. Read [the architecture decisions](docs/decisions/README.md).
 4. Review [the development status](DEVELOPMENT_STATUS.md).
+5. Follow the [development setup guide](docs/DEVELOPMENT_SETUP.md).
 5. Follow [the contribution guide](CONTRIBUTING.md) before proposing changes.
 
 Build and test instructions will be added alongside the first runnable source projects.
