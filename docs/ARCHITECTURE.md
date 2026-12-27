@@ -1,5 +1,9 @@
 # NOVA AI — Architecture Overview
 
+> [!WARNING]
+> **This is an evolving design document for a project that is still in development.** It describes intended architecture and technical direction. It does not mean that the described components have been implemented, integrated, tested, or released.
+
+
 ## 1. Purpose
 
 NOVA is designed as a modular personal assistant. Its architecture must allow conversational intelligence, local and remote model providers, memory, voice, tools, agents, and desktop capabilities to evolve without becoming one tightly coupled application.
