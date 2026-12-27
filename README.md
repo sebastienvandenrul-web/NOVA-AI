@@ -70,9 +70,10 @@ This runtime decision is separate from the longer-term NOVA Native model effort.
 
 The current source includes:
 
-- Provider-neutral AI request and response contracts.
-- An initial OpenAI-compatible Chat Completions provider for local loopback and remote HTTPS endpoints.
-- Unit tests for request validation and provider HTTP behaviour.
+- Provider-neutral AI request, response, and conversation-message contracts.
+- An OpenAI-compatible Chat Completions provider for local loopback and remote HTTPS endpoints.
+- Caller-supplied multi-message conversation history, with supported system, user, and assistant roles.
+- Unit tests for request validation, history serialization, authentication-header handling, HTTP errors, malformed responses, and endpoint transport validation.
 - A minimal WPF development shell and local model-runtime lifecycle contracts.
 
 See the [provider integration guide](docs/providers/openai-compatible.md) for endpoint configuration, limitations, and validation details. These components are an early development foundation, not a complete assistant.

@@ -10,38 +10,42 @@
 - **Project state:** Active development
 - **Release status:** No stable public release
 - **Production readiness:** Not established
-- **Repository maturity:** Initial codebase foundation and project documentation
-- **Implementation status:** Early scaffolding; core functionality remains to be developed and validated
+- **Repository maturity:** Early codebase foundation with one provider implementation
+- **Implementation status:** Core contracts and an initial provider slice are implemented; desktop assistant functionality remains to be developed and validated
 
 The presence of a design, architecture document, roadmap item, interface, or project file does not prove that the corresponding feature has been implemented.
 
 ## What currently exists in this repository
 
 - Project overview, architecture documentation, roadmap, and architecture decision records.
-- Agent/contributor instructions in `AGENTS.md`.
+- Contributor instructions, contribution guidance, security policy, and GitHub issue templates.
 - A .NET 10 solution containing a core library, a WPF desktop host, and a core test project.
-- Initial provider-neutral AI request/response contracts.
-- Initial local model runtime lifecycle contracts.
+- Provider-neutral AI request, response, and conversation-message contracts.
+- An OpenAI-compatible Chat Completions provider supporting local loopback HTTP and remote HTTPS endpoints.
+- Caller-supplied multi-message conversation history for the initial provider.
+- Tests for request validation, conversation-history serialization, authorization-header handling, HTTP errors, malformed responses, and insecure remote HTTP rejection.
+- Initial local model-runtime lifecycle contracts.
 - A minimal WPF development shell that displays an explicit work-in-progress notice.
-- A small initial unit-test suite for AI request validation.
-- A GitHub Actions workflow intended to restore, build, and test the solution on Windows.
-- Contribution and security guidance, issue templates, and a baseline Git ignore configuration.
+- A GitHub Actions workflow that restores, builds, and tests the solution on Windows with .NET 10.
 
-These are starter scaffolding and contracts. They do not constitute a complete NOVA application.
+The latest recorded CI run for the current provider implementation completed successfully: [GitHub Actions run 8](https://github.com/sebastienvandenrul-web/NOVA-AI/actions/runs/52177618398).
+
+These components are an early development foundation. They do not constitute a complete NOVA application.
 
 ## What is not being claimed
 
 This repository does not currently claim that:
 
 - A complete NOVA desktop assistant is available.
-- The WPF shell provides chat or model inference.
-- Any AI provider implementation is integrated in this new codebase.
+- The WPF shell provides a chat interface or model inference.
+- A production-ready provider registry or application orchestration layer exists.
 - The bundled Ollama runtime manager is implemented.
 - NOVA Native is trained or ready for use.
 - Voice, avatar, vision, memory, agents, or plugins are implemented.
+- Streaming, tool calls, or provider-specific usage metadata are implemented by the initial provider.
 - Named Pipe transport is secure or validated.
 - Installers, updates, or release packages are complete.
-- The solution or tests have passed a local build or CI run unless a successful run is linked and recorded.
+- The project is widely adopted or production-ready.
 
 ## Status definitions
 

@@ -5,7 +5,7 @@ using System.Text.Json.Serialization;
 namespace Nova.Core.AI;
 
 /// <summary>
-/// Sends single-turn chat requests to an OpenAI-compatible Chat Completions endpoint.
+/// Sends chat-completion requests to an OpenAI-compatible Chat Completions endpoint.
 /// This supports compatible local runtimes as well as HTTPS-hosted providers.
 /// </summary>
 public sealed class OpenAiCompatibleProvider : IAiProvider
@@ -81,11 +81,15 @@ public sealed class OpenAiCompatibleProvider : IAiProvider
     {
         ArgumentNullException.ThrowIfNull(request);
 
+        var messages = request.Messages
+            .Select(message => new ChatMessage(message.Role, message.Content))
+            .ToArray();
+
         using var message = new HttpRequestMessage(HttpMethod.Post, _endpoint)
         {
             Content = JsonContent.Create(new ChatCompletionRequest(
                 _modelId,
-                [new ChatMessage("user", request.Prompt)],
+                messages,
                 Stream: false))
         };
 

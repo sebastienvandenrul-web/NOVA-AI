@@ -20,6 +20,7 @@ This roadmap records the intended workstreams. It is not a release promise; phas
 
 - [x] Define initial provider-neutral AI request and response contracts.
 - [x] Define the initial local model-runtime lifecycle contract.
+- [x] Define validated conversation-message and request-history contracts.
 - [ ] Define service boundaries and configuration ownership in code.
 - [ ] Establish structured diagnostics and error handling.
 - [ ] Add automated tests for startup, shutdown, and service registration.
@@ -35,8 +36,8 @@ This roadmap records the intended workstreams. It is not a release promise; phas
 ## Workstream 3 — AI providers and NOVA Native
 
 - [x] Implement the initial non-streaming OpenAI-compatible Chat Completions provider.
-- [ ] Add multi-message conversation support and provider capability negotiation.
-- [ ] Add streaming with cancellation and partial-response handling.
+- [x] Support caller-supplied multi-message conversation history.
+- [ ] Add provider capability negotiation and streaming with cancellation and partial-response handling.
 - [ ] Add provider-specific integration tests against supported local runtimes.
 - [ ] Specify NOVA Native model goals and evaluation criteria.
 - [ ] Design and version the NOVA Native tokenizer.

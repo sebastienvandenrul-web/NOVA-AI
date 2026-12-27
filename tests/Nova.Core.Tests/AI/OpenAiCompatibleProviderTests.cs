@@ -9,7 +9,7 @@ namespace Nova.Core.Tests.AI;
 public sealed class OpenAiCompatibleProviderTests
 {
     [Fact]
-    public async Task GenerateAsync_SendsChatCompletionRequest_AndReturnsAssistantText()
+    public async Task GenerateAsync_SendsConversationHistory_AndReturnsAssistantText()
     {
         var handler = new StubHttpMessageHandler(async (request, _) =>
         {
@@ -26,11 +26,18 @@ public sealed class OpenAiCompatibleProviderTests
             Assert.False(json.RootElement.GetProperty("stream").GetBoolean());
 
             var messages = json.RootElement.GetProperty("messages");
-            Assert.Equal("user", messages[0].GetProperty("role").GetString());
-            Assert.Equal("Hello, NOVA.", messages[0].GetProperty("content").GetString());
+            Assert.Equal(4, messages.GetArrayLength());
+            Assert.Equal("system", messages[0].GetProperty("role").GetString());
+            Assert.Equal("You are NOVA.", messages[0].GetProperty("content").GetString());
+            Assert.Equal("user", messages[1].GetProperty("role").GetString());
+            Assert.Equal("Hello.", messages[1].GetProperty("content").GetString());
+            Assert.Equal("assistant", messages[2].GetProperty("role").GetString());
+            Assert.Equal("Hello. How can I help?", messages[2].GetProperty("content").GetString());
+            Assert.Equal("user", messages[3].GetProperty("role").GetString());
+            Assert.Equal("Explain the next step.", messages[3].GetProperty("content").GetString());
 
             return JsonResponse(
-                """{"choices":[{"message":{"role":"assistant","content":"Hello from the test provider."}}]}""");
+                """{"choices":[{"message":{"role":"assistant","content":"Here is the next step."}}]}""");
         });
 
         using var httpClient = new HttpClient(handler);
@@ -40,9 +47,17 @@ public sealed class OpenAiCompatibleProviderTests
             "test-model",
             apiKey: "local-test-key");
 
-        var response = await provider.GenerateAsync(new AiRequest("Hello, NOVA."));
+        var request = new AiRequest(
+        [
+            new AiMessage("system", "You are NOVA."),
+            new AiMessage("user", "Hello."),
+            new AiMessage("assistant", "Hello. How can I help?"),
+            new AiMessage("user", "Explain the next step.")
+        ]);
 
-        Assert.Equal("Hello from the test provider.", response.Text);
+        var response = await provider.GenerateAsync(request);
+
+        Assert.Equal("Here is the next step.", response.Text);
         Assert.Equal("openai-compatible", response.ProviderId);
         Assert.Equal("test-model", response.ModelId);
         Assert.True(provider.Descriptor.IsLocal);
