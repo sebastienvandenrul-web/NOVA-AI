@@ -1,5 +1,9 @@
 # NOVA AI — Roadmap
 
+> [!WARNING]
+> **NOVA AI IS STILL IN DEVELOPMENT.** This roadmap describes planned work, not completed functionality or a release commitment. Most listed implementation tasks remain to be done unless explicitly marked otherwise with evidence.
+
+
 This roadmap records the intended workstreams. It is not a release promise; phases and completion status must be updated only when evidence supports the change.
 
 ## Foundation
