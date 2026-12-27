@@ -1,10 +1,27 @@
 # NOVA AI
 
+> [!WARNING]
+> **NOVA AI IS NOT FINISHED. THIS PROJECT IS CURRENTLY IN THE DEVELOPMENT STAGE.**
+>
+> NOVA is an ongoing work in progress. It is not a completed product, not a production-ready application, and not an officially released stable version. Features, systems, interfaces, and capabilities described in this repository may be planned, experimental, partially implemented, or not implemented yet. Nothing should be considered finished unless its implementation and validation are explicitly documented.
+
 **NOVA — Personal AI Assistant** is a long-term project to build a modular, cross-platform personal AI assistant that can understand, communicate, remember, and help users act across their digital environment.
 
 NOVA is intended to combine conversational intelligence with voice, vision, memory, tools, agents, and desktop integration. The project aims to develop a first-party **NOVA Native** model and runtime while retaining support for external providers where useful.
 
-> **Project status:** Foundation and architecture repository. Components described as planned or in development are not necessarily implemented. See the roadmap and documentation for the current scope.
+## Current development status
+
+**Development stage: Active / Work in Progress (WIP)**
+
+The repository is being built incrementally. At this stage, it contains the initial project foundation, architecture documentation, development direction, and selected technical decisions. It does **not** contain a finished NOVA application or a complete implementation of the systems described below.
+
+- No stable public release is available.
+- No production-readiness claim is made.
+- Planned features are not necessarily implemented.
+- Architecture documents describe intended direction, not proof of working functionality.
+- Implementation and validation status must be updated as development progresses.
+
+See [DEVELOPMENT_STATUS.md](DEVELOPMENT_STATUS.md) for the status policy and [the roadmap](docs/ROADMAP.md) for planned work.
 
 ## Vision
 
@@ -30,6 +47,8 @@ NOVA should become an assistant that can:
 | MCP & Plugins | Extensible integrations with explicit permissions and capability boundaries |
 | Windows Desktop | Desktop shell, installation, updates, and user experience |
 | Security & Privacy | Threat modelling, secrets handling, access control, auditability, and safe defaults |
+
+These are development areas and intended capabilities. Their inclusion in this table does not mean they are already available.
 
 ## Architectural principles
 
@@ -57,6 +76,7 @@ NOVA-AI/
 ├── tests/                   # Automated tests
 ├── tools/                   # Development and maintenance utilities
 ├── README.md
+├── DEVELOPMENT_STATUS.md
 ├── CONTRIBUTING.md
 ├── SECURITY.md
 └── .gitignore
@@ -71,7 +91,8 @@ This repository currently contains the project foundation and documentation. The
 1. Read [the architecture overview](docs/ARCHITECTURE.md).
 2. Review [the roadmap](docs/ROADMAP.md).
 3. Read [the architecture decisions](docs/decisions/README.md).
-4. Follow [the contribution guide](CONTRIBUTING.md) before proposing changes.
+4. Review [the development status](DEVELOPMENT_STATUS.md).
+5. Follow [the contribution guide](CONTRIBUTING.md) before proposing changes.
 
 Build and test instructions will be added alongside the first runnable source projects.
 
@@ -81,14 +102,15 @@ Never commit API keys, access tokens, passwords, private certificates, personal 
 
 Please report vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
 
-## Project status
+## Project status terminology
 
 NOVA is an evolving project. Documentation distinguishes between:
 
-- **Direction:** intended long-term behaviour.
-- **Decision:** an explicitly selected technical approach.
-- **In progress:** work being implemented.
+- **Planned:** intended work that has not necessarily started.
+- **In progress:** currently being implemented.
+- **Implemented:** code exists, but may not yet be fully validated.
 - **Validated:** behaviour supported by repeatable tests or evidence.
+- **Released:** included in a specifically identified public release.
 
 A feature must not be described as complete merely because it appears in the architecture or roadmap.
 
