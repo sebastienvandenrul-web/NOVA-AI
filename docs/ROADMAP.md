@@ -13,7 +13,7 @@ This roadmap records the intended workstreams. It is not a release promise; phas
 - [x] Add GitHub issue templates.
 - [x] Add .NET solution structure, build conventions, and Windows CI workflow.
 - [x] Verify the initial solution restore, build, and test workflow in GitHub Actions.
-- [ ] Select and add an open-source license.
+- [x] Select and add Apache License 2.0 (`Apache-2.0`).
 - [ ] Publish a first versioned development release after the first functional slice is validated.
 
 ## Workstream 1 — Core architecture

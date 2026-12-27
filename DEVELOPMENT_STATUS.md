@@ -17,7 +17,7 @@ The presence of a design, architecture document, roadmap item, interface, or pro
 
 ## What currently exists in this repository
 
-- Project overview, architecture documentation, roadmap, architecture decision records, contribution guidance, and security policy.
+- Project overview, architecture documentation, roadmap, architecture decision records, contribution guidance, security policy, and the Apache License 2.0.
 - A .NET 10 solution containing a core library, a WPF desktop host, and a core test project.
 - Provider-neutral AI request, response, and conversation-message contracts.
 - An OpenAI-compatible Chat Completions provider supporting local loopback HTTP and remote HTTPS endpoints.
@@ -30,6 +30,12 @@ The presence of a design, architecture document, roadmap item, interface, or pro
 The previous provider-and-conversation implementation passed GitHub Actions run 9. The desktop chat integration passed GitHub Actions run 11, including restore, build, and the complete automated test suite: [run 11](https://github.com/sebastienvandenrul-web/NOVA-AI/actions/runs/52179388965).
 
 These components are an early development foundation. They do not constitute a complete NOVA application.
+
+## License
+
+- **Project license:** Apache License 2.0 (`Apache-2.0`).
+- The complete license text is maintained in the root [LICENSE](LICENSE) file.
+- Third-party dependencies and externally sourced assets may have separate license terms.
 
 ## What is not being claimed
 

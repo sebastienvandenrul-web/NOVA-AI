@@ -1,5 +1,7 @@
 # NOVA AI
 
+[![NOVA CI](https://github.com/sebastienvandenrul-web/NOVA-AI/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/sebastienvandenrul-web/NOVA-AI/actions/workflows/ci.yml) [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+
 [![NOVA CI](https://github.com/sebastienvandenrul-web/NOVA-AI/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/sebastienvandenrul-web/NOVA-AI/actions/workflows/ci.yml)
 
 > [!WARNING]
@@ -129,4 +131,6 @@ A feature must not be described as complete merely because it appears in the arc
 
 ## License
 
-No license has been selected yet. Until a license is added, the repository should not be treated as granting permission to reuse, modify, or redistribute its contents.
+The original NOVA AI source code and project documentation in this repository are licensed under the **Apache License 2.0**. See [LICENSE](LICENSE) for the complete license text. The SPDX identifier is `Apache-2.0`.
+
+Third-party packages, tools, datasets, model weights, and other externally sourced assets remain subject to their own licenses and terms. The Apache license does not grant rights to use NOVA or third-party trademarks.

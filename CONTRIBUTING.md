@@ -8,6 +8,10 @@ Thank you for your interest in NOVA. This repository is being developed incremen
 - Check existing issues and discussions to avoid duplicate work.
 - For substantial changes, open an issue first and describe the problem, proposed approach, alternatives, and validation plan.
 
+## License and contributions
+
+The repository's original code and documentation are licensed under the Apache License 2.0. By intentionally submitting a contribution for inclusion, you agree that it is submitted under Apache-2.0, as described in Section 5 of the license, unless a separate written agreement says otherwise. Only submit material that you created or are authorized to contribute, and retain relevant third-party attribution and license notices.
+
 ## Development expectations
 
 - Keep changes focused and explain why they are needed.
